@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg             # High-speed async Postgres driver
+pydantic
+alembic             # For DB migrations (we'll use this later)
